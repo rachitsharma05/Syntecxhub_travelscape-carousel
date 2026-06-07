@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TravelScape Carousel</title>
+
+    <link rel="icon"
+          href="assets/favicon.png"
+          type="image/png">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Theme Toggle -->
+
+    <button id="themeToggle"
+            class="theme-toggle">
+
+        <i class="fa-solid fa-moon"></i>
+
+    </button>
+
+    <!-- Header -->
+
+    <header class="hero">
+
+        <h1>TravelScape Carousel</h1>
+
+        <p>
+            Explore six beautiful destinations around the world.
+        </p>
+
+    </header>
+
+    <!-- Carousel -->
+
+    <section class="carousel-wrapper">
+
+        <div class="carousel-container">
+
+            <!-- Slide 1 -->
+
+            <div class="slide active">
+
+                <img src="assets/ayodhya.png"
+                     alt="Ayodhya">
+
+            </div>
+
+            <!-- Slide 2 -->
+
+            <div class="slide">
+
+                <img src="assets/paris.png"
+                     alt="Paris">
+
+            </div>
+
+            <!-- Slide 3 -->
+
+            <div class="slide">
+
+                <img src="assets/tokyo.png"
+                     alt="Tokyo">
+
+            </div>
+
+            <!-- Slide 4 -->
+
+            <div class="slide">
+
+                <img src="assets/dubai.png"
+                     alt="Dubai">
+
+            </div>
+
+            <!-- Slide 5 -->
+
+            <div class="slide">
+
+                <img src="assets/switzerland.png"
+                     alt="Switzerland">
+
+            </div>
+
+            <!-- Slide 6 -->
+
+            <div class="slide">
+
+                <img src="assets/bali.png"
+                     alt="Bali">
+
+            </div>
+
+            <!-- Prev -->
+
+            <button id="prevBtn"
+                    class="nav-btn prev">
+
+                <i class="fa-solid fa-chevron-left"></i>
+
+            </button>
+
+            <!-- Next -->
+
+            <button id="nextBtn"
+                    class="nav-btn next">
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </button>
+
+        </div>
+
+        <!-- Counter -->
+
+        <div class="slide-counter">
+
+            <span id="currentSlide">
+                01
+            </span>
+
+            /
+
+            <span id="totalSlides">
+                06
+            </span>
+
+        </div>
+
+        <!-- Dots -->
+
+        <div class="dots-container">
+
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+
+        </div>
+
+    </section>
+
+    <!-- Features -->
+
+    <section class="features">
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-images"></i>
+
+            <h3>Image Slider</h3>
+
+            <p>
+                Smooth transitions between destinations.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-mobile-screen"></i>
+
+            <h3>Responsive</h3>
+
+            <p>
+                Works on mobile, tablet and desktop.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-moon"></i>
+
+            <h3>Dark Mode</h3>
+
+            <p>
+                Switch between light and dark themes.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+
+    <section class="about">
+
+        <h2>About Project</h2>
+
+        <p>
+
+            TravelScape Carousel is a responsive
+            image slider developed using HTML,
+            CSS and JavaScript. It includes
+            autoplay, navigation controls,
+            dot indicators and theme switching.
+
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Rachit Sharma |
+            SyntecxHub Frontend Internship
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
